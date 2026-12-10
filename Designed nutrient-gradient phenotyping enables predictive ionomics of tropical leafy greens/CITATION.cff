@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this pipeline, please cite the associated article."
-title: "Predictive ionomics pipeline: leakage-free cross-validated prediction of leaf mineral composition with AutoGluon and TabPFN"
+title: "Designed nutrient-gradient phenotyping enables predictive ionomics of tropical leafy greens"
 type: software
 version: "1.1.0"
 license: MIT
